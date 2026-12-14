@@ -1,0 +1,11 @@
+[project]
+name = "radius-answer-mcp"
+version = "0.1.0"
+description = "Local MCP server for Radius whiteboard answer captures"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=2.3.0",
+]
+
+[tool.uv]
+package = false

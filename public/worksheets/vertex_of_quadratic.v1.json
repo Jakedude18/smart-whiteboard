@@ -1,0 +1,105 @@
+{
+  "worksheet_id": "vertex-quadratic-worksheet",
+  "version": "1.0",
+  "title": "The Vertex of a Quadratic Practice",
+  "source_pdf": "vertex_of_quadratic.pdf",
+  "page_count": 1,
+  "questions": [
+    {
+      "problem_id": "vertex-q01-domain",
+      "prompt": "Determine the domain of f(x) = x^2 + 14x + 1.",
+      "answer_key": "(-\u221e, \u221e)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.5236486486486487,
+        "y": 0.20860495436766624,
+        "w": 0.2533783783783784,
+        "h": 0.03780964797913951
+      }
+    },
+    {
+      "problem_id": "vertex-q01-range",
+      "prompt": "Determine the range of f(x) = x^2 + 14x + 1.",
+      "answer_key": "[-48, \u221e)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.5236486486486487,
+        "y": 0.2803129074315515,
+        "w": 0.2533783783783784,
+        "h": 0.03780964797913951
+      }
+    },
+    {
+      "problem_id": "vertex-q01-increase",
+      "prompt": "Determine where f(x) = x^2 + 14x + 1 is increasing.",
+      "answer_key": "(-7, \u221e)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7094594594594594,
+        "y": 0.3246414602346806,
+        "w": 0.18158783783783783,
+        "h": 0.03780964797913951
+      }
+    },
+    {
+      "problem_id": "vertex-q01-decrease",
+      "prompt": "Determine where f(x) = x^2 + 14x + 1 is decreasing.",
+      "answer_key": "(-\u221e, -7)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7094594594594594,
+        "y": 0.3683181225554107,
+        "w": 0.18158783783783783,
+        "h": 0.03780964797913951
+      }
+    },
+    {
+      "problem_id": "vertex-q02-domain",
+      "prompt": "Determine the domain of f(x) = -4(x - 5)^2 + 7.",
+      "answer_key": "(-\u221e, \u221e)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.5236486486486487,
+        "y": 0.5775749674054759,
+        "w": 0.2533783783783784,
+        "h": 0.03780964797913951
+      }
+    },
+    {
+      "problem_id": "vertex-q02-range",
+      "prompt": "Determine the range of f(x) = -4(x - 5)^2 + 7.",
+      "answer_key": "(-\u221e, 7]",
+      "answer_box": {
+        "page": 1,
+        "x": 0.5236486486486487,
+        "y": 0.6492829204693612,
+        "w": 0.2533783783783784,
+        "h": 0.03780964797913951
+      }
+    },
+    {
+      "problem_id": "vertex-q02-increase",
+      "prompt": "Determine where f(x) = -4(x - 5)^2 + 7 is increasing.",
+      "answer_key": "(-\u221e, 5)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7094594594594594,
+        "y": 0.6936114732724902,
+        "w": 0.18158783783783783,
+        "h": 0.03780964797913951
+      }
+    },
+    {
+      "problem_id": "vertex-q02-decrease",
+      "prompt": "Determine where f(x) = -4(x - 5)^2 + 7 is decreasing.",
+      "answer_key": "(5, \u221e)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7094594594594594,
+        "y": 0.7372881355932204,
+        "w": 0.18158783783783783,
+        "h": 0.03780964797913951
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://radius.local/schemas/answer-attempt-history-v1.schema.json",
+  "title": "Radius Whiteboard Answer Attempt History",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schema_version",
+    "worksheet_id",
+    "worksheet_version",
+    "pdf_fingerprint",
+    "problem_id",
+    "prompt",
+    "answer_key_version",
+    "first_attempt_at",
+    "attempt_count",
+    "attempts_to_correct",
+    "first_correct_at",
+    "elapsed_to_correct_ms",
+    "attempts"
+  ],
+  "properties": {
+    "format": {
+      "const": "org.mathnasium.radius.whiteboard.answer-attempt-history"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "worksheet_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "worksheet_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pdf_fingerprint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "problem_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "answer_key_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "first_attempt_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "attempt_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "attempts_to_correct": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "first_correct_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "elapsed_to_correct_ms": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "attempts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "attempt_id",
+          "attempt_number",
+          "attempted_at",
+          "answer_started_at",
+          "elapsed_ms",
+          "verdict",
+          "confidence",
+          "recognized_answer",
+          "work_shown",
+          "method",
+          "errors",
+          "partial_assessment",
+          "feedback",
+          "evidence",
+          "student_work_sha256"
+        ],
+        "properties": {
+          "attempt_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "attempt_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "attempted_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "answer_started_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "elapsed_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "verdict": {
+            "enum": ["correct", "incorrect", "uncertain"]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "recognized_answer": {
+            "type": "string"
+          },
+          "work_shown": {
+            "type": "boolean"
+          },
+          "method": {
+            "type": "string"
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "partial_assessment": {
+            "type": "object"
+          },
+          "feedback": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "student_work_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "worksheet_id": "reasoning-in-groups-worksheet",
+  "version": "1.0",
+  "title": "Reasoning in Groups",
+  "source_pdf": "Reasoning_in_groups.pdf",
+  "page_count": 1,
+  "questions": [
+    {
+      "problem_id": "reasoning-groups-q01",
+      "prompt": "A store gives away 1 milk carton for every package of 3 cookies sold. If 2 milk cartons were given away, how many cookies were sold? Complete the groups and give the total.",
+      "answer_key": "6 cookies (2 groups of 3)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.1757,
+        "y": 0.3057,
+        "w": 0.2669,
+        "h": 0.1647
+      }
+    },
+    {
+      "problem_id": "reasoning-groups-q02",
+      "prompt": "A store gives away 1 milk carton for every package of 3 cookies sold. If 12 cookies were sold, how many milk cartons were given away? Complete the groups and give the total.",
+      "answer_key": "4 milk cartons (12 cookies make 4 groups of 3)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.5608,
+        "y": 0.2978,
+        "w": 0.2635,
+        "h": 0.2503
+      }
+    },
+    {
+      "problem_id": "reasoning-groups-q03",
+      "prompt": "A store gives away 1 milk carton for every package of 3 cookies sold. If 3 milk cartons were given away, how many cookies were sold? Complete the groups and give the total.",
+      "answer_key": "9 cookies (3 groups of 3)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.1757,
+        "y": 0.6377,
+        "w": 0.2669,
+        "h": 0.2147
+      }
+    },
+    {
+      "problem_id": "reasoning-groups-q04",
+      "prompt": "A store gives away 1 milk carton for every package of 3 cookies sold. If 15 cookies were sold, how many milk cartons were given away? Complete the groups and give the total.",
+      "answer_key": "5 milk cartons (15 cookies make 5 groups of 3)",
+      "answer_box": {
+        "page": 1,
+        "x": 0.5608,
+        "y": 0.6271,
+        "w": 0.2635,
+        "h": 0.2991
+      }
+    }
+  ]
+}

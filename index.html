@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A local-first whiteboard for drawing on worksheet PDFs."
+    />
+    <title>Radius Whiteboard — Local Demo</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Radius Whiteboard home">
+          <span class="brand-mark">R</span>
+          <span>Radius <span class="brand-light">Whiteboard</span></span>
+        </a>
+        <div class="document-title" id="document-title">Untitled board</div>
+        <div class="top-actions">
+          <span class="local-badge"><span></span> Saved locally</span>
+          <button class="button button-quiet" id="load-rounding-demo">
+            Load rounding.pdf
+          </button>
+          <button class="button button-quiet" id="load-reasoning-demo">
+            Load Reasoning in Groups.pdf
+          </button>
+          <button class="button button-primary" id="check-work-button" disabled>
+            Check work with Copilot
+          </button>
+          <button class="button button-quiet" id="review-answer-capture-button" disabled>
+            Review answers
+          </button>
+          <button class="button button-quiet" id="export-button" disabled>
+            Export page
+          </button>
+          <label class="button button-primary file-button">
+            Open PDF
+            <input id="pdf-input" type="file" accept="application/pdf,.pdf" />
+          </label>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="tool-rail" aria-label="Whiteboard tools">
+          <div class="tool-group">
+            <button class="tool-button active" data-tool="pen" aria-label="Pen" title="Pen (P)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.5-1 10.8-10.8a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/><path d="m14.8 6.7 3 3"/></svg>
+            </button>
+            <button class="tool-button" data-tool="highlighter" aria-label="Highlighter" title="Highlighter (H)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 9-9 5 5-9 9H4v-5Z"/><path d="m11 8 5 5M3 22h18"/></svg>
+            </button>
+            <button class="tool-button" data-tool="eraser" aria-label="Eraser" title="Eraser (E)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 19-4-4a2 2 0 0 1 0-3l8-8a2 2 0 0 1 3 0l7 7a2 2 0 0 1 0 3l-5 5H7Z"/><path d="m8 8 8 8M14 19l5-5"/></svg>
+            </button>
+            <div class="tool-divider"></div>
+            <button class="tool-button" data-tool="line" aria-label="Line" title="Line (L)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5"/></svg>
+            </button>
+            <button class="tool-button" data-tool="rectangle" aria-label="Rectangle" title="Rectangle (R)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1"/></svg>
+            </button>
+            <button class="tool-button" data-tool="capture" aria-label="Capture area" title="Capture area for checking">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M8 9h8v6H8z"/></svg>
+            </button>
+          </div>
+          <div class="rail-bottom">
+            <button class="tool-button" id="undo-button" aria-label="Undo" title="Undo (Ctrl+Z)" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h9a7 7 0 0 1 0 14h-2"/></svg>
+            </button>
+            <button class="tool-button" id="redo-button" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9h-9a7 7 0 0 0 0 14h2"/></svg>
+            </button>
+            <button class="tool-button danger-tool" id="clear-button" aria-label="Clear page" title="Clear page" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 14h10l1-14M9 7V4h6v3"/></svg>
+            </button>
+          </div>
+        </aside>
+
+        <section class="canvas-area" aria-label="PDF whiteboard">
+          <div class="board-toolbar">
+            <div class="tool-context">
+              <span class="context-label" id="active-tool-label">Pen</span>
+              <span class="context-separator"></span>
+              <label class="color-control" title="Pencil color">
+                <input id="color-input" type="color" value="#2447e8" aria-label="Pencil color" />
+              </label>
+              <div class="color-swatches" role="group" aria-label="Pencil color presets">
+                <button type="button" class="color-swatch active" data-color="#2447e8" aria-label="Blue pencil" title="Blue"></button>
+                <button type="button" class="color-swatch" data-color="#252a3b" aria-label="Black pencil" title="Black"></button>
+                <button type="button" class="color-swatch" data-color="#dc4e5e" aria-label="Red pencil" title="Red"></button>
+                <button type="button" class="color-swatch" data-color="#26956f" aria-label="Green pencil" title="Green"></button>
+                <button type="button" class="color-swatch" data-color="#8b55c7" aria-label="Purple pencil" title="Purple"></button>
+              </div>
+              <label class="thickness-control" title="Pencil thickness">
+                <input id="stroke-size" type="range" min="1" max="16" step="1" value="5" aria-label="Pencil thickness" />
+                <output id="stroke-size-output" for="stroke-size">5 px</output>
+              </label>
+            </div>
+            <div class="zoom-controls">
+              <button id="graph-button" class="math-action" disabled>
+                <span aria-hidden="true">⌁</span> Graph function
+              </button>
+              <span class="context-separator"></span>
+              <button id="zoom-out" aria-label="Zoom out">−</button>
+              <span id="zoom-label">100%</span>
+              <button id="zoom-in" aria-label="Zoom in">+</button>
+              <span class="context-separator"></span>
+              <button id="fit-button" class="fit-button">Fit</button>
+            </div>
+          </div>
+
+          <div class="stage-scroll" id="stage-scroll">
+            <div class="welcome-card" id="welcome-card">
+              <div class="welcome-illustration" aria-hidden="true">
+                <div class="paper paper-back"></div>
+                <div class="paper paper-front">
+                  <span class="worksheet-line"></span>
+                  <span class="worksheet-line short"></span>
+                  <span class="worksheet-answer">x = 4</span>
+                  <span class="worksheet-check">✓</span>
+                </div>
+                <span class="spark spark-one">✦</span>
+                <span class="spark spark-two">✳</span>
+              </div>
+              <p class="eyebrow">A calm space for working things out</p>
+              <h1>Bring a worksheet to life.</h1>
+              <p class="welcome-copy">
+                Open a PDF from your computer, then write, highlight, and work
+                through it page by page.
+              </p>
+              <label class="button button-primary welcome-open">
+                Choose a PDF
+                <input id="welcome-pdf-input" type="file" accept="application/pdf,.pdf" />
+              </label>
+              <p class="privacy-note">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg>
+                Your PDF and annotations stay on this device.
+              </p>
+            </div>
+            <div class="sheet-wrap hidden" id="sheet-wrap">
+              <canvas id="pdf-canvas" aria-label="PDF page"></canvas>
+              <canvas id="ink-canvas" aria-label="Annotation layer"></canvas>
+            </div>
+          </div>
+
+          <footer class="pagebar">
+            <div class="page-nav">
+              <button id="previous-page" aria-label="Previous page" disabled>‹</button>
+              <span class="page-count"><span id="page-number">—</span><span class="page-slash">/</span><span id="page-total">—</span></span>
+              <button id="next-page" aria-label="Next page" disabled>›</button>
+            </div>
+            <span class="page-hint" id="page-hint">Open a PDF to get started</span>
+            <button class="text-button" id="download-annotations" disabled>Save annotations</button>
+          </footer>
+        </section>
+      </main>
+      <dialog class="graph-dialog" id="graph-dialog" aria-labelledby="graph-title">
+        <form id="graph-form">
+          <div class="dialog-heading">
+            <div class="math-icon" aria-hidden="true">ƒx</div>
+            <div>
+              <h2 id="graph-title">Graph a function</h2>
+              <p>Set the viewing window, then drag to place the graph on the page.</p>
+            </div>
+            <button type="button" class="dialog-close" id="graph-close" aria-label="Close">×</button>
+          </div>
+          <label class="field-label" for="function-expression">Function</label>
+          <div class="equation-input">
+            <span>y =</span>
+            <input id="function-expression" value="x^2" autocomplete="off" spellcheck="false" />
+          </div>
+          <p class="field-hint">Try <code>x^2</code>, <code>sin(x)</code>, or <code>sqrt(abs(x))</code>. Use x, arithmetic, and common math functions.</p>
+          <div class="range-grid">
+            <label class="field-label">x min<input id="graph-x-min" type="number" step="any" value="-10" /></label>
+            <label class="field-label">x max<input id="graph-x-max" type="number" step="any" value="10" /></label>
+            <label class="field-label">y min<input id="graph-y-min" type="number" step="any" value="-10" /></label>
+            <label class="field-label">y max<input id="graph-y-max" type="number" step="any" value="10" /></label>
+          </div>
+          <div class="dialog-actions">
+            <button type="button" class="button button-quiet" id="graph-cancel">Cancel</button>
+            <button type="submit" class="button button-primary">Place graph</button>
+          </div>
+        </form>
+      </dialog>
+      <dialog class="graph-dialog capture-dialog" id="capture-dialog" aria-labelledby="capture-title">
+        <div class="capture-dialog-content">
+          <div class="dialog-heading">
+            <div class="math-icon capture-icon" aria-hidden="true">▧</div>
+            <div>
+              <h2 id="capture-title">Work area captured</h2>
+              <p id="capture-details">Selected area from this page.</p>
+            </div>
+            <button type="button" class="dialog-close" id="capture-close" aria-label="Close">×</button>
+          </div>
+          <img id="capture-preview" class="capture-preview" alt="Captured worksheet work area" />
+          <div class="dialog-actions">
+            <button type="button" class="button button-quiet" id="download-capture">Download crop</button>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="graph-dialog extraction-dialog" id="extraction-dialog" aria-labelledby="extraction-title">
+        <div class="extraction-content">
+          <div class="dialog-heading">
+            <div class="math-icon capture-icon" aria-hidden="true">Aa</div>
+            <div>
+              <h2 id="extraction-title">Captured answers</h2>
+              <p id="extraction-summary">Load worksheets/rounding.pdf first.</p>
+            </div>
+            <button type="button" class="dialog-close" id="extraction-close" aria-label="Close">×</button>
+          </div>
+          <p class="extraction-instructions">
+            Pen strokes and answer-box images are captured automatically after you pause writing. Captures stay on this device and sync to written-answers/. Use Check work with Copilot to request an instructor-initiated review; checks do not run automatically.
+          </p>
+          <div class="result-panel hidden" id="extraction-result" role="status" aria-live="polite"></div>
+          <div id="extraction-results" class="extraction-results hidden" aria-live="polite"></div>
+          <div class="dialog-actions">
+            <button type="button" class="button button-quiet" id="extraction-cancel">Cancel</button>
+            <button type="button" class="button button-quiet" id="extraction-download" disabled>Download answer bundle</button>
+            <button type="button" class="button button-primary" id="extraction-close-results">Done</button>
+          </div>
+          <p class="consent-note">The board reads locally recorded MCP verdicts to display check marks. Attempts, timestamps, elapsed time to first correct answer, and partial assessments are stored locally for instructor review. Uncertain results are not official grades.</p>
+        </div>
+      </dialog>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

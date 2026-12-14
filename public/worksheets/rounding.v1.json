@@ -1,0 +1,225 @@
+{
+  "worksheet_id": "rounding-worksheet",
+  "version": "1.0",
+  "title": "Rounding to the Nearest Ten",
+  "source_pdf": "rounding.pdf",
+  "page_count": 1,
+  "questions": [
+    {
+      "problem_id": "rounding-q01",
+      "prompt": "Round 53 to the nearest ten.",
+      "answer_key": "50",
+      "answer_box": {
+        "page": 1,
+        "x": 0.20033670033670034,
+        "y": 0.14805194805194805,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q02",
+      "prompt": "Round 105 to the nearest ten.",
+      "answer_key": "110",
+      "answer_box": {
+        "page": 1,
+        "x": 0.4764309764309764,
+        "y": 0.14805194805194805,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q03",
+      "prompt": "Round 765 to the nearest ten.",
+      "answer_key": "770",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7255892255892256,
+        "y": 0.14805194805194805,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q04",
+      "prompt": "Round 75 to the nearest ten.",
+      "answer_key": "80",
+      "answer_box": {
+        "page": 1,
+        "x": 0.20033670033670034,
+        "y": 0.2792207792207792,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q05",
+      "prompt": "Round 123 to the nearest ten.",
+      "answer_key": "120",
+      "answer_box": {
+        "page": 1,
+        "x": 0.4764309764309764,
+        "y": 0.2792207792207792,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q06",
+      "prompt": "Round 912 to the nearest ten.",
+      "answer_key": "910",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7255892255892256,
+        "y": 0.2792207792207792,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q07",
+      "prompt": "Round 19 to the nearest ten.",
+      "answer_key": "20",
+      "answer_box": {
+        "page": 1,
+        "x": 0.20033670033670034,
+        "y": 0.4103896103896104,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q08",
+      "prompt": "Round 133 to the nearest ten.",
+      "answer_key": "130",
+      "answer_box": {
+        "page": 1,
+        "x": 0.4764309764309764,
+        "y": 0.4103896103896104,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q09",
+      "prompt": "Round 84 to the nearest ten.",
+      "answer_key": "80",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7138047138047138,
+        "y": 0.4103896103896104,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q10",
+      "prompt": "Round 108 to the nearest ten.",
+      "answer_key": "110",
+      "answer_box": {
+        "page": 1,
+        "x": 0.21212121212121213,
+        "y": 0.5402597402597402,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q11",
+      "prompt": "Round 476 to the nearest ten.",
+      "answer_key": "480",
+      "answer_box": {
+        "page": 1,
+        "x": 0.4764309764309764,
+        "y": 0.5402597402597402,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q12",
+      "prompt": "Round 142 to the nearest ten.",
+      "answer_key": "140",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7255892255892256,
+        "y": 0.5402597402597402,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q13",
+      "prompt": "Round 96 to the nearest ten.",
+      "answer_key": "100",
+      "answer_box": {
+        "page": 1,
+        "x": 0.20033670033670034,
+        "y": 0.6714285714285714,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q14",
+      "prompt": "Round 52 to the nearest ten.",
+      "answer_key": "50",
+      "answer_box": {
+        "page": 1,
+        "x": 0.46464646464646464,
+        "y": 0.6714285714285714,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q15",
+      "prompt": "Round 175 to the nearest ten.",
+      "answer_key": "180",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7255892255892256,
+        "y": 0.6714285714285714,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q16",
+      "prompt": "Round 22 to the nearest ten.",
+      "answer_key": "20",
+      "answer_box": {
+        "page": 1,
+        "x": 0.20033670033670034,
+        "y": 0.8025974025974026,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q17",
+      "prompt": "Round 101 to the nearest ten.",
+      "answer_key": "100",
+      "answer_box": {
+        "page": 1,
+        "x": 0.4764309764309764,
+        "y": 0.8025974025974026,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    },
+    {
+      "problem_id": "rounding-q18",
+      "prompt": "Round 405 to the nearest ten.",
+      "answer_key": "410",
+      "answer_box": {
+        "page": 1,
+        "x": 0.7255892255892256,
+        "y": 0.8025974025974026,
+        "w": 0.08922558922558922,
+        "h": 0.04415584415584416
+      }
+    }
+  ]
+}

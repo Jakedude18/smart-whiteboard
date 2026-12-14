@@ -1,0 +1,129 @@
+{
+  "worksheet_id": "change-worksheet",
+  "version": "1.0",
+  "title": "Making Change from Multiples of One Dollar",
+  "source_image": "change.png",
+  "page_count": 1,
+  "questions": [
+    {
+      "problem_id": "change-q01",
+      "prompt": "How much change from $4.00 for a $2.81 purchase?",
+      "answer_key": "$1.19",
+      "answer_box": {
+        "page": 1,
+        "x": 0.16298811544991512,
+        "y": 0.1445466491458607,
+        "w": 0.13921901528013583,
+        "h": 0.04204993429697766
+      }
+    },
+    {
+      "problem_id": "change-q02",
+      "prompt": "How much change from $10.00 for a $4.59 purchase?",
+      "answer_key": "$5.41",
+      "answer_box": {
+        "page": 1,
+        "x": 0.16298811544991512,
+        "y": 0.24967148488830487,
+        "w": 0.13921901528013583,
+        "h": 0.04204993429697766
+      }
+    },
+    {
+      "problem_id": "change-q03",
+      "prompt": "How much change from $7.00 for a $3.14 purchase?",
+      "answer_key": "$3.86",
+      "answer_box": {
+        "page": 1,
+        "x": 0.16298811544991512,
+        "y": 0.35348226018396844,
+        "w": 0.13921901528013583,
+        "h": 0.04204993429697766
+      }
+    },
+    {
+      "problem_id": "change-q04",
+      "prompt": "How much change from $8.00 for a $5.73 purchase?",
+      "answer_key": "$2.27",
+      "answer_box": {
+        "page": 1,
+        "x": 0.16298811544991512,
+        "y": 0.45860709592641263,
+        "w": 0.13921901528013583,
+        "h": 0.04204993429697766
+      }
+    },
+    {
+      "problem_id": "change-q05",
+      "prompt": "How much change from $10.00 for a $8.05 purchase?",
+      "answer_key": "$1.95",
+      "answer_box": {
+        "page": 1,
+        "x": 0.634974533106961,
+        "y": 0.6084099868593955,
+        "w": 0.22071307300509338,
+        "h": 0.045992115637319315
+      }
+    },
+    {
+      "problem_id": "change-q06",
+      "prompt": "How much change from $5.00 for a $1.68 purchase?",
+      "answer_key": "$3.32",
+      "answer_box": {
+        "page": 1,
+        "x": 0.634974533106961,
+        "y": 0.6583442838370565,
+        "w": 0.22071307300509338,
+        "h": 0.045992115637319315
+      }
+    },
+    {
+      "problem_id": "change-q07",
+      "prompt": "How much change from $9.00 for a $6.20 purchase?",
+      "answer_key": "$2.80",
+      "answer_box": {
+        "page": 1,
+        "x": 0.634974533106961,
+        "y": 0.7082785808147175,
+        "w": 0.22071307300509338,
+        "h": 0.045992115637319315
+      }
+    },
+    {
+      "problem_id": "change-q08",
+      "prompt": "How much change from $15.00 for a $9.46 purchase?",
+      "answer_key": "$5.54",
+      "answer_box": {
+        "page": 1,
+        "x": 0.634974533106961,
+        "y": 0.7582128777923784,
+        "w": 0.22071307300509338,
+        "h": 0.045992115637319315
+      }
+    },
+    {
+      "problem_id": "change-q09",
+      "prompt": "How much change from $3.00 for a $0.37 purchase?",
+      "answer_key": "$2.63",
+      "answer_box": {
+        "page": 1,
+        "x": 0.634974533106961,
+        "y": 0.8081471747700394,
+        "w": 0.22071307300509338,
+        "h": 0.045992115637319315
+      }
+    },
+    {
+      "problem_id": "change-q10",
+      "prompt": "How much change from $20.00 for a $7.92 purchase?",
+      "answer_key": "$12.08",
+      "answer_box": {
+        "page": 1,
+        "x": 0.634974533106961,
+        "y": 0.8580814717477004,
+        "w": 0.22071307300509338,
+        "h": 0.045992115637319315
+      }
+    }
+  ]
+}

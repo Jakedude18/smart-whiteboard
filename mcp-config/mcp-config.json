@@ -1,0 +1,53 @@
+{
+  "mcpServers": {
+    "google-drive": {
+      "tools": [
+        "*"
+      ],
+      "type": "http",
+      "url": "https://drivemcp.googleapis.com/mcp/v1",
+      "headers": {}
+    },
+    "drive-docs": {
+      "tools": [
+        "search_files",
+        "read_file"
+      ],
+      "type": "local",
+      "command": "node",
+      "args": [
+        "/home/fuzzy/Desktop/Mathnasium/Radius V2/gcloud-mcp/server.mjs"
+      ],
+      "env": {
+        "GDRIVE_OAUTH_PATH": "/home/fuzzy/Desktop/Mathnasium/Radius V2/gcloud-mcp/.config/client_secret_772915030323-81dc5c9iafk508k7ndjfhtpg2fa57sii.apps.googleusercontent.com.json",
+        "GDRIVE_CREDENTIALS_PATH": "/home/fuzzy/Desktop/Mathnasium/Radius V2/gcloud-mcp/.config/.gdrive-server-credentials.json"
+      }
+    },
+    "weather": {
+      "tools": [
+        "*"
+      ],
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/home/fuzzy/Desktop/Mathnasium/mcp_research/weather",
+        "run",
+        "weather.py"
+      ]
+    },
+    "radius-answers": {
+      "tools": [
+        "*"
+      ],
+      "type": "local",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "/home/fuzzy/Desktop/Mathnasium/Radius V2/local-whiteboard",
+        "python",
+        "/home/fuzzy/Desktop/Mathnasium/Radius V2/local-whiteboard/answer_mcp_server.py"
+      ]
+    }
+  }
+}
